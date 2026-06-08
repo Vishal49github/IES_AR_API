@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/ies
+    username: root
+    password: Vidibh@286972
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: bhosalevd@gmail.com
+    password: Vidibh@286988
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
